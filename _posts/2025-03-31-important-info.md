@@ -13,9 +13,3 @@ image: ''
 #caption: '"Bei der Arbeit…"'
 ---
 
-Am Donnerstag, den **22. Mai 2025** um **19.00 Uhr** 
-lade ich recht herzlich in das Rathaus der
-Stadt Hemsbach zur Ausstellung _Könige, Bürger und andere Menschen_ ein.
-<br>
-<br>
-Die Einführung gibt die Kunsthistorikerin _Dr. Pamela Pachl_.
